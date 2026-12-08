@@ -1,12 +1,17 @@
+import java.sql.SQLOutput;
+import java.util.Scanner;
 public class Practice{
     static void main(String[]args){
 
 
-        int mark = 50;
-        if(mark >= 33){
-            System.out.println("Pass");
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Entre Your Age");
+        int age = sc.nextInt();
+
+        if(age>18 ){
+            System.out.println("Elligible to vote");
         }else{
-            System.out.println("Fail");
+            System.out.println("Next time");
         }
 
 
