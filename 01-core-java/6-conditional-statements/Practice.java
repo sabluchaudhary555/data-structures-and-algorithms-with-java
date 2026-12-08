@@ -2,11 +2,11 @@ public class Practice{
     static void main(String[]args){
 
 
-        int num=1;
-        if(num%2 == 0){
-            System.out.println("num is even");
+        int mark = 50;
+        if(mark >= 33){
+            System.out.println("Pass");
         }else{
-            System.out.println("num is odd");
+            System.out.println("Fail");
         }
 
 
