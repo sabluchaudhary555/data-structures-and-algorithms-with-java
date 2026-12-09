@@ -4,15 +4,23 @@ public class Practice{
     static void main(String[]args){
 
 
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Entre Your Age");
-        int age = sc.nextInt();
+        int age =8;
+        double weight = 5.0;
 
-        if(age>18 ){
-            System.out.println("Elligible to vote");
+        if(age>=18) {
+            if (weight >= 50) {
+                System.out.println("You are elligible to donate");
+            } else {
+                System.out.println("Your weight is not 50 at least");
+            }
         }else{
-            System.out.println("Next time");
+            System.out.println("You are not elligible");
         }
+
+
+
+
+
 
 
     }
