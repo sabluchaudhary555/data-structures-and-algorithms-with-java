@@ -4,19 +4,18 @@ public class Practice{
     static void main(String[]args){
 
 
-        int age =8;
-        double weight = 5.0;
-
-        if(age>=18) {
-            if (weight >= 50) {
-                System.out.println("You are elligible to donate");
-            } else {
-                System.out.println("Your weight is not 50 at least");
+        int marks = 80;
+        if(marks>=50){
+            if(marks>=90){
+                System.out.println("Grade A");
+            }else if(marks>=80){
+                System.out.println("Grade B");
+            }else{
+                System.out.println("Grade C");
             }
         }else{
-            System.out.println("You are not elligible");
+            System.out.println("Failed");
         }
-
 
 
 
